@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T11:28:27.636166+00:00",
-  "generated_at_ist": "2026-12-25T16:58:10.896103+05:30",
+  "generated_at": "2026-12-25T11:43:56.667374+00:00",
+  "generated_at_ist": "2026-12-25T17:13:36.007951+05:30",
   "universe_size": 200,
-  "candidates_scanned": 198,
+  "candidates_scanned": 199,
   "candidates_passing_gate": 0,
   "grade_counts": {
     "A": 0,
